@@ -1,0 +1,115 @@
+{
+  "events": [
+    [
+      "issue",
+      "v1"
+    ],
+    [
+      "start",
+      "paving",
+      0,
+      1
+    ],
+    [
+      "confirm_clear",
+      "paving",
+      0,
+      3
+    ],
+    [
+      "start",
+      "paving",
+      1,
+      3
+    ],
+    [
+      "delay",
+      "paving",
+      1,
+      2
+    ],
+    [
+      "accessChange",
+      "shop",
+      5,
+      7
+    ],
+    [
+      "replan",
+      "v2"
+    ]
+  ],
+  "control": {
+    "touch": {
+      "left": [
+        1,
+        3
+      ],
+      "right": [
+        3,
+        5
+      ]
+    },
+    "shared": [
+      {
+        "place": [
+          2,
+          3
+        ],
+        "time": [
+          5,
+          7
+        ]
+      },
+      {
+        "place": [
+          2,
+          3
+        ],
+        "time": [
+          5,
+          7
+        ]
+      }
+    ],
+    "sparse": [
+      {
+        "place": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "time": [
+          0,
+          2
+        ]
+      },
+      {
+        "place": [
+          [
+            1,
+            3
+          ]
+        ],
+        "time": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "target": {
+    "north": [
+      "paving"
+    ],
+    "south": [
+      "haul"
+    ],
+    "maxPerDispatch": 2
+  }
+}

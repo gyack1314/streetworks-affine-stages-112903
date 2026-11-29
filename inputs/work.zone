@@ -1,0 +1,5 @@
+phase paving for i in [0,4) at 2*i+1 for 2 occupy [i,i+1) by north
+phase haul for j in [0,2) at 3*j+2 for 2 occupy [3-j,4-j) by south
+access shop keep [2,3) during [5,7)
+phase finish for i in [0,4) configurable after paving(i) delay 1 occupy [i,i+1) by north
+target tablet max 2 instructions per dispatch
